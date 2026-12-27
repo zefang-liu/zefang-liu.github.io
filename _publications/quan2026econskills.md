@@ -8,6 +8,7 @@ excerpt: "EconSkills turns successful visits to economic data portals into instr
 date: 2026-10-01
 venue: "NeurIPS Workshop on Evaluation of Interactive Agents (IAEval)"
 paperurl: "https://arxiv.org/abs/2609.19523"
+posterurl: /files/quan2026econskills_poster.pdf
 confurl: "https://eval-interactive-agents-workshop.github.io/"
 dataurl: "https://huggingface.co/datasets/EconWebArena/EconSkills"
 citation: "Yinzhu Quan, Zefang Liu. &quot;EconSkills: Studying Skill Transfer and Retrieval for Web Agents on Live Economic Data.&quot; <i>arXiv preprint arXiv:2609.19523</i> (2026)."

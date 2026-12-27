@@ -8,12 +8,15 @@ excerpt: "This survey examines what multimodal agents remember and how they deci
 date: 2026-10-14
 venue: "arXiv:2610.19366"
 paperurl: "https://arxiv.org/abs/2610.19366"
+weburl: "https://seeing-maintaining-learning.github.io/"
 citation: "Minghao Guo et al. &quot;Seeing, Maintaining, and Learning: The Evolution of Multimodal Agent Memory.&quot; <i>arXiv preprint arXiv:2610.19366</i> (2026)."
 ---
 
 **Summary**
 
 This survey examines what multimodal agents remember and how they decide which memories to keep. We compare ways to store information from different media and distinguish systems that reuse fixed memories, update records under fixed rules, or learn how to manage their memories over time.
+
+The [companion reading list](https://github.com/Seeing-Maintaining-Learning/multimodal-agent-memory-evolution) groups papers and benchmarks by modality and memory design.
 
 <details>
 <summary>All authors</summary>

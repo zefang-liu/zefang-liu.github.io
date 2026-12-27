@@ -8,6 +8,7 @@ excerpt: "StreamHear uses an offline speech recognizer to train a streaming mode
 date: 2026-09-30
 venue: "NeurIPS Workshop on Real-Time Conversational Agents (RTCA)"
 paperurl: "https://arxiv.org/abs/2608.13717"
+posterurl: /files/liu2026rehear_poster.pdf
 confurl: "https://rtcaneurips26.github.io/"
 citation: "Zefang Liu, Chenyang Zhu, Sangwoo Cho, Xujun Peng, Shi-Xiong Zhang, Sambit Sahu. &quot;StreamHear: Domain-Adapted Pseudo-Labeling for Semi-Supervised Streaming Speech Recognition.&quot; <i>NeurIPS Workshop on Real-Time Conversational Agents (RTCA)</i> (2026)."
 ---

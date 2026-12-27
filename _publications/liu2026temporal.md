@@ -8,6 +8,9 @@ excerpt: "How should a language model read the time between events? We compare w
 date: 2026-07-04
 venue: "ACL Workshop on Generation, Evaluation and Metrics (GEM)"
 paperurl: "https://aclanthology.org/2026.gem-main.5/"
+posterurl: /files/liu2026temporal_poster.pdf
+codeurl: "https://github.com/CapitalOne-Research/temporal-tokenization"
+dataurl: "https://huggingface.co/tppllm"
 confurl: "https://gem-workshop.com/"
 citation: "Zefang Liu, Nam H Nguyen, Yinzhu Quan, Shi-Xiong Zhang. &quot;Temporal Tokenization Strategies for Event Sequence Modeling with Large Language Models.&quot; <i>Proceedings of the Fifth Workshop on Generation, Evaluation and Metrics (GEM)</i>, 41-51 (2026)."
 ---

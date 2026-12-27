@@ -11,7 +11,9 @@ confurl: 'https://gem-workshop.com/'
 weburl: 'https://econwebarena.github.io'
 paperurl: 'https://aclanthology.org/2026.gem-main.67/'
 dataurl: 'https://huggingface.co/datasets/EconWebArena/EconWebArena'
-posterurl: /files/liu2025econwebarena_poster.pdf
+posterurl: /files/liu2025econwebarena_acl2026_poster.pdf
+slidesurl: /files/liu2025econwebarena_slides.pdf
+codeurl: 'https://github.com/econwebarena/BrowserGym/tree/econ-web-arena/browsergym/econwebarena'
 citation: 'Liu, Zefang, and Quan, Yinzhu. &quot;EconWebArena: Benchmarking Autonomous Agents on Economic Tasks in Realistic Web Environments.&quot; <i>Proceedings of the Fifth Workshop on Generation, Evaluation and Metrics (GEM)</i>, 779-796 (2026).'
 ---
 
