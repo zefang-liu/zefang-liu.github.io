@@ -2,7 +2,7 @@
 title: "SecQA: A Concise Question-Answering Dataset for Evaluating Large Language Models in Computer Security"
 authors: "<b>Zefang Liu</b>"
 collection: publications
-category: conferences
+category: preprints
 permalink: /publication/liu2023secqa
 excerpt: 'SecQA introduces a specialized dataset for evaluating the performance of large language models in computer security through multiple-choice questions.'
 date: 2023-12-01

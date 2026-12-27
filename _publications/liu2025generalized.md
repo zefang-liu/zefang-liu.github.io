@@ -2,7 +2,7 @@
 title: "A Generalized Multinodal Model for Plasma Particle and Energy Transport"
 authors: "<b>Zefang Liu</b>, Weston M. Stacey"
 collection: publications
-category: conferences
+category: preprints
 permalink: /publication/liu2025generalized
 excerpt: 'A generalized multinodal model is introduced for toroidal plasma, enabling flexible simulation of particle and energy transport and efficient integration with reactor-scale and data-driven plasma studies.'
 date: 2025-07-18

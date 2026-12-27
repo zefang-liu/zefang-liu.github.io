@@ -2,7 +2,7 @@
 title: "AgentBnB: A Browser-Based Cybersecurity Tabletop Exercise with Large Language Model Support and Retrieval-Aligned Scaffolding"
 authors: "Arman Anwar, <b>Zefang Liu</b>"
 collection: publications
-category: conferences
+category: preprints
 permalink: /publication/anwar2025agentbnb
 excerpt: 'AgentBnB uses AI agents and retrieval-based hints to turn cybersecurity tabletop training into a lightweight, scalable browser game.'
 date: 2025-10-31

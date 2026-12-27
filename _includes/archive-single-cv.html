@@ -38,7 +38,7 @@
     {% endif %}
     <p class="archive__item-excerpt" itemprop="description">
       {% if post.authors%} {{ post.authors }}<br/>
-      {% endif %}{% if post.venue%} <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} {% endif %}<br/>
+      {% endif %}{% if post.venue%} <i>{{ post.venue }}</i>, {% if post.venue_year %}{{ post.venue_year }}{% else %}{{ post.date | default: "1900-01-01" | date: "%Y" }}{% endif %} {% endif %}<br/>
       {% if post.paperurl %} [<a href="{{ post.paperurl }}">Paper</a>] {% endif %}
       {% if post.slidesurl %} [<a href="{{ post.slidesurl }}">Slides</a>] {% endif %}
       {% if post.posterurl %} [<a href="{{ post.posterurl }}">Poster</a>] {% endif %}

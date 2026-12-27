@@ -2,7 +2,7 @@
 title: "Deep Reinforcement Learning based Group Recommender System"
 authors: "<b>Zefang Liu</b>, Shuran Wen, Yinzhu Quan"
 collection: publications
-category: conferences
+category: preprints
 permalink: /publication/liu2021deep
 excerpt: 'This paper introduces a Deep Reinforcement learning-based Group Recommender System (DRGR) using actor-critic networks and the deep deterministic policy gradient algorithm.'
 date: 2021-06-01

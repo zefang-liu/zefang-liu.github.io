@@ -2,7 +2,7 @@
 title: "Yelp Review Rating Prediction: Machine Learning and Deep Learning Models"
 authors: "<b>Zefang Liu</b>"
 collection: publications
-category: conferences
+category: preprints
 permalink: /publication/liu2020yelp
 excerpt: 'This paper predicts Yelp restaurant ratings using both traditional machine learning models and transformer-based models.'
 date: 2020-12-01

@@ -2,7 +2,7 @@
 title: "Optimizing External Sources for Controlled Burning Plasma in Tokamaks with Neural Ordinary Differential Equations"
 authors: "<b>Zefang Liu</b>, Weston M. Stacey"
 collection: publications
-category: conferences
+category: preprints
 permalink: /publication/liu2025optimizing
 excerpt: 'NeuralPlasmaODE is used to optimize external particle and energy sources in tokamaks by solving inverse problems that guide plasma toward desired core conditions through differentiable control.'
 date: 2025-07-13

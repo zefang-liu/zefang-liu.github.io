@@ -12,9 +12,11 @@ codeurl: 'https://github.com/zefang-liu/AutoBnB'
 posterurl: /files/liu2025autobnbrag_poster.pdf
 slidesurl: /files/liu2025autobnbrag_slides.pdf
 confurl: 'https://llm4sec-workshop.github.io/index'
-citation: 'Liu, Zefang and Anwar, Arman. &quot;AutoBnB-RAG: Enhancing Multi-Agent Incident Response with Retrieval-Augmented Generation.&quot; <i>arXiv preprint arXiv:2508.13118</i> (2025).'
+citation: 'Liu, Zefang and Anwar, Arman. &quot;AutoBnB-RAG: Enhancing Multi-Agent Incident Response with Retrieval-Augmented Generation.&quot; <i>IEEE International Conference on Data Mining Workshops (ICDMW)</i>, 1190-1199 (2025).'
 
 ---
+
+[IEEE proceedings](https://doi.org/10.1109/ICDMW69685.2025.00141)
 
 **Abstract**
 
