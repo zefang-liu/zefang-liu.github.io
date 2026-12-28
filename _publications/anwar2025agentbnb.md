@@ -6,7 +6,7 @@ category: preprints
 permalink: /publication/anwar2025agentbnb
 excerpt: 'AgentBnB uses AI agents and retrieval-based hints to turn cybersecurity tabletop training into a lightweight, scalable browser game.'
 date: 2025-10-31
-venue: 'arXiv preprint arXiv:2511.00265'
+venue: 'arXiv:2511.00265'
 paperurl: 'https://arxiv.org/abs/2511.00265'
 citation: 'Anwar, Arman, and Zefang Liu. &quot;AgentBnB: A Browser-Based Cybersecurity Tabletop Exercise with Large Language Model Support and Retrieval-Aligned Scaffolding.&quot; <i>arXiv preprint arXiv:2511.00265</i> (2025).'
 

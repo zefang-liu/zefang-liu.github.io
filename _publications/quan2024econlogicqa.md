@@ -7,11 +7,11 @@ permalink: /publication/quan2024econlogicqa
 excerpt: "We introduce EconLogicQA, a benchmark designed to evaluate large language models' ability to understand and sequence complex economic events, demonstrating its effectiveness through evaluations of various models."
 date: 2024-05-01
 venue: '2024 Conference on Empirical Methods in Natural Language Processing (EMNLP) Findings'
-paperurl: 'https://arxiv.org/abs/2405.07938'
+paperurl: 'https://aclanthology.org/2024.findings-emnlp.125/'
 dataurl: 'https://huggingface.co/datasets/yinzhu-quan/econ_logic_qa'
 posterurl: /files/quan2024econlogicqa_poster.pdf
-confurl: 'https://aclanthology.org/2024.findings-emnlp.125/'
-citation: 'Quan, Yinzhu, and Liu, Zefang. &quot;EconLogicQA: A Question-Answering Benchmark for Evaluating Large Language Models in Economic Sequential Reasoning.&quot; <i>arXiv preprint arXiv:2405.07938</i> (2024).'
+confurl: 'https://aclanthology.org/2024.findings-emnlp/'
+citation: 'Quan, Yinzhu, and Liu, Zefang. &quot;EconLogicQA: A Question-Answering Benchmark for Evaluating Large Language Models in Economic Sequential Reasoning.&quot; <i>Findings of the Association for Computational Linguistics: EMNLP 2024</i>, 2273-2282.'
 ---
 
 **Abstract**

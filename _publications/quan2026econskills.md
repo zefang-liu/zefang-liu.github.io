@@ -6,7 +6,7 @@ category: conferences
 permalink: /publication/quan2026econskills
 excerpt: "EconSkills turns successful visits to economic data portals into instructions that web agents can reuse."
 date: 2026-10-01
-venue: "NeurIPS Workshop on Evaluation of Interactive Agents (IAEval)"
+venue: "NeurIPS 2026 Workshop on Evaluation of Interactive Agents (IAEval)"
 paperurl: "https://arxiv.org/abs/2609.19523"
 posterurl: /files/quan2026econskills_poster.pdf
 confurl: "https://eval-interactive-agents-workshop.github.io/"

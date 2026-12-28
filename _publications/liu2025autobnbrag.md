@@ -6,8 +6,8 @@ category: conferences
 permalink: /publication/liu2025autobnbrag
 excerpt: 'AutoBnB-RAG adds retrieval-augmented generation to multi-agent incident response, improving coordination and decision-making in cyber incident simulations.'
 date: 2025-08-18
-venue: 'ICDM 2025 Workshop on the use of Large Language Models for Cybersecurity (LLM4Sec)'
-paperurl: 'https://arxiv.org/abs/2508.13118'
+venue: 'ICDM 2025 Workshop on the Use of Large Language Models for Cybersecurity (LLM4Sec)'
+paperurl: 'https://doi.org/10.1109/ICDMW69685.2025.00141'
 codeurl: 'https://github.com/zefang-liu/AutoBnB'
 posterurl: /files/liu2025autobnbrag_poster.pdf
 slidesurl: /files/liu2025autobnbrag_slides.pdf
@@ -15,8 +15,6 @@ confurl: 'https://llm4sec-workshop.github.io/index'
 citation: 'Liu, Zefang and Anwar, Arman. &quot;AutoBnB-RAG: Enhancing Multi-Agent Incident Response with Retrieval-Augmented Generation.&quot; <i>IEEE International Conference on Data Mining Workshops (ICDMW)</i>, 1190-1199 (2025).'
 
 ---
-
-[IEEE proceedings](https://doi.org/10.1109/ICDMW69685.2025.00141)
 
 **Abstract**
 

@@ -6,7 +6,7 @@ category: conferences
 permalink: /publication/liu2026streamhear
 excerpt: "StreamHear uses an offline speech recognizer to train a streaming model on recordings with few human transcripts."
 date: 2026-09-30
-venue: "NeurIPS Workshop on Real-Time Conversational Agents (RTCA)"
+venue: "NeurIPS 2026 Workshop on Real-Time Conversational Agents (RTCA)"
 paperurl: "https://arxiv.org/abs/2608.13717"
 posterurl: /files/liu2026rehear_poster.pdf
 confurl: "https://rtcaneurips26.github.io/"

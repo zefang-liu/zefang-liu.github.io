@@ -1,0 +1,3 @@
+{%- assign year = include.paper.date | date: "%Y" -%}
+{%- assign year = include.paper.venue_year | default: year | append: "" -%}
+<i>{{ include.paper.venue }}</i>{% unless include.paper.venue contains year %}, {{ year }}{% endunless -%}

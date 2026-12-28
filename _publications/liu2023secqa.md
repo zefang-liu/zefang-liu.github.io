@@ -6,7 +6,7 @@ category: preprints
 permalink: /publication/liu2023secqa
 excerpt: 'SecQA introduces a specialized dataset for evaluating the performance of large language models in computer security through multiple-choice questions.'
 date: 2023-12-01
-venue: 'arXiv preprint arXiv:2312.15838'
+venue: 'arXiv:2312.15838'
 paperurl: 'https://arxiv.org/abs/2312.15838'
 codeurl: 'https://github.com/zefang-liu/lm-evaluation-harness'
 dataurl: 'https://huggingface.co/datasets/zefang-liu/secqa'

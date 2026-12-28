@@ -7,11 +7,11 @@ permalink: /publication/liu2024application
 excerpt: 'A novel Neural ODE-based model is introduced for simulating tokamak plasma dynamics, offering precise energy transfer analysis crucial for advancing controlled thermonuclear fusion.'
 date: 2024-03-01
 venue: 'ICLR 2024 Workshop on AI4DifferentialEquations in Science (AI4DiffEqtnsInSci)'
-paperurl: 'https://arxiv.org/abs/2403.01635'
+paperurl: 'https://openreview.net/pdf?id=xxVd8WBzNi'
 posterurl: /files/liu2024application_poster.pdf
 codeurl: 'https://github.com/zefang-liu/NeuralPlasmaODE'
 confurl: 'https://ai4diffeqtnsinsci.github.io/papers'
-citation: 'Liu, Zefang, and Weston M. Stacey. &quot;Application of Neural Ordinary Differential Equations for Tokamak Plasma Dynamics Analysis.&quot; <i>arXiv preprint arXiv:2403.01635</i> (2024).'
+citation: 'Liu, Zefang, and Weston M. Stacey. &quot;Application of Neural Ordinary Differential Equations for Tokamak Plasma Dynamics Analysis.&quot; <i>ICLR 2024 Workshop on AI4DifferentialEquations in Science (AI4DiffEqtnsInSci)</i>.'
 ---
 
 **Abstract**

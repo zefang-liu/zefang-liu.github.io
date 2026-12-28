@@ -6,7 +6,7 @@ category: conferences
 permalink: /publication/liu2026rehear
 excerpt: "ReHear checks machine-generated transcripts against the original audio before using them to train a speech recognizer."
 date: 2026-09-30
-venue: "NeurIPS Workshop on Real-Time Conversational Agents (RTCA)"
+venue: "NeurIPS 2026 Workshop on Real-Time Conversational Agents (RTCA)"
 paperurl: "https://arxiv.org/abs/2602.18721"
 posterurl: /files/liu2026rehear_poster.pdf
 confurl: "https://rtcaneurips26.github.io/"

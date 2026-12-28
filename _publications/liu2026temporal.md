@@ -6,7 +6,7 @@ category: conferences
 permalink: /publication/liu2026temporal
 excerpt: "How should a language model read the time between events? We compare ways to encode timestamps for event prediction."
 date: 2026-07-04
-venue: "ACL Workshop on Generation, Evaluation and Metrics (GEM)"
+venue: "ACL 2026 Workshop on Generation, Evaluation and Metrics (GEM)"
 paperurl: "https://aclanthology.org/2026.gem-main.5/"
 posterurl: /files/liu2026temporal_poster.pdf
 codeurl: "https://github.com/CapitalOne-Research/temporal-tokenization"

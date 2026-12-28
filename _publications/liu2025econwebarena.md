@@ -6,7 +6,7 @@ category: conferences
 permalink: /publication/liu2025econwebarena
 excerpt: "EconWebArena is a benchmark of 360 human-curated tasks from real websites that evaluates autonomous agents' ability to perform complex, multimodal economic reasoning and web navigation using authoritative sources."
 date: 2026-07-04
-venue: 'ACL Workshop on Generation, Evaluation and Metrics (GEM) <strong>(Oral)</strong>'
+venue: 'ACL 2026 Workshop on Generation, Evaluation and Metrics (GEM) <strong>(Oral)</strong>'
 confurl: 'https://gem-workshop.com/'
 weburl: 'https://econwebarena.github.io'
 paperurl: 'https://aclanthology.org/2026.gem-main.67/'

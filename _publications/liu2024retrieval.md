@@ -6,13 +6,14 @@ category: conferences
 permalink: /publication/liu2024retrieval
 excerpt: 'We present TESRBench, a benchmark for retrieving temporal event sequences from descriptions, and TPP-Embedding, a model aligning sequences and descriptions in a shared embedding space, achieving state-of-the-art performance on TESRBench.'
 date: 2024-10-15
+venue_year: 2025
 venue: 'NAACL 2025 Workshop on Knowledge-Augmented Methods for NLP (KnowledgeNLP)'
-paperurl: 'https://arxiv.org/abs/2410.14043'
+paperurl: 'https://aclanthology.org/2025.knowledgenlp-1.3/'
 codeurl: 'https://github.com/zefang-liu/TPP-Embedding'
 dataurl: 'https://huggingface.co/tppllm'
 posterurl: /files/liu2024retrieval_poster.pdf
-confurl: 'https://aclanthology.org/2025.knowledgenlp-1.3/'
-citation: 'Liu, Zefang and Quan, Yinzhu. &quot;Retrieval of Temporal Event Sequences from Textual Descriptions.&quot; <i>arXiv preprint arXiv:2410.14043</i> (2024).'
+confurl: 'https://aclanthology.org/2025.knowledgenlp-1/'
+citation: 'Liu, Zefang and Quan, Yinzhu. &quot;Retrieval of Temporal Event Sequences from Textual Descriptions.&quot; <i>Proceedings of the 4th International Workshop on Knowledge-Augmented Methods for Natural Language Processing</i>, 37-49 (2025).'
 ---
 
 **Abstract**
