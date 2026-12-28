@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: 关于我
+title: 个人简介
 lang: zh-CN
 permalink: /zh/
 alternate: /
@@ -18,6 +18,6 @@ author_profile: true
 
 {% include experience.html entries=site.data.experience.education %}
 
-## 代表性论文
+## 代表论文
 
 {% include paper-list.html %}
