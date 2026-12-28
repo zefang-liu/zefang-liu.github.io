@@ -6,4 +6,4 @@ permalink: /zh/publication/liu2025optimizing/
 alternate: /publication/liu2025optimizing
 ---
 
-给定期望的等离子体芯部状态，如何反推出需要施加的粒子源和能量源？我们通过神经常微分方程求解器进行自动微分，优化外部源的变化过程，使模拟轨迹尽可能接近目标轨迹。这一方法使 NeuralPlasmaODE 除了进行正向模拟，还能用于设计燃烧控制方案。
+我们先设定等离子体密度或温度随时间变化的目标，再反推需要补充多少粒子和能量。我们用 NeuralPlasmaODE 模拟等离子体的响应，逐步调整加热功率等输入，让模拟结果接近目标。

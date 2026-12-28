@@ -4,8 +4,8 @@ authors: "Fernando Perez-Cruz, Briland Hitaj, Giovanna Maria Dimitri, …, <b>Ze
 collection: publications
 category: manuscripts
 permalink: /publication/perezcruz2026unreasonable
-excerpt: "The Unreasonable Benchmark tracks everyday reasoning tasks that still trip up language models."
-excerpt_zh: "The Unreasonable Benchmark 持续收集和更新看似简单、却仍会难倒语言模型的日常推理任务。"
+excerpt: "The Unreasonable Benchmark collects everyday reasoning problems that language models still get wrong."
+excerpt_zh: "The Unreasonable Benchmark 收集看似简单、却仍会难倒大语言模型的日常推理题。"
 date: 2026-07-02
 venue: "Journal of Data-centric Machine Learning Research"
 venue_zh: "《以数据为中心的机器学习研究》"
@@ -16,7 +16,7 @@ citation: "Fernando Perez-Cruz et al. &quot;The Unreasonable Benchmark.&quot; <i
 
 **Summary**
 
-The Unreasonable Benchmark tracks everyday reasoning tasks that still trip up language models. Contributors submit examples of simple tasks that models get wrong. The benchmark adds new failures and retires solved questions to keep the evaluation focused on persistent errors.
+Contributors submit everyday tasks that expose recurring errors in language models. As models improve, the benchmark retires problems they can reliably solve and adds new examples of mistakes. This keeps the tests focused on weaknesses that persist.
 
 <details>
 <summary>All authors</summary>

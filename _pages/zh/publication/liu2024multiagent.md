@@ -6,4 +6,4 @@ permalink: /zh/publication/liu2024multiagent/
 alternate: /publication/liu2024multiagent
 ---
 
-我们借助 Backdoors & Breaches 卡牌游戏模拟网络安全事件，比较集中式、分散式和混合式团队结构。通过分析不同结构下智能体的交流与表现，研究团队如何分配决策职责、协调行动并适应不断变化的事件。
+我们在 Backdoors & Breaches 桌面推演中比较三种决策方式：由一个智能体指挥、团队共同决策，以及两者结合。统一指挥有助于协调行动，但如果成员没有充分交流，团队仍然可能漏掉重要线索。

@@ -6,4 +6,4 @@ permalink: /zh/publication/liu2024cyberbench/
 alternate: /publication/liu2024cyberbench
 ---
 
-CyberBench 为多项网络安全任务提供统一的评估方式，便于比较不同大语言模型的表现。我们还利用网络安全语料对开放模型进行指令微调，得到 CyberInstruct。在所评估的安全任务中，CyberInstruct 的表现与大型专有模型相近。
+CyberBench 把多项网络安全任务放在一起，方便比较不同模型的表现。我们用其中的训练数据微调出一系列名为 CyberInstruct 的模型。在多项任务上，这些模型的表现优于参与对比的开放模型，与 GPT-4 相近。

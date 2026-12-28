@@ -6,4 +6,4 @@ permalink: /zh/publication/perezcruz2026unreasonable/
 alternate: /publication/perezcruz2026unreasonable
 ---
 
-贡献者提交看似简单、语言模型却经常答错的日常任务。这个基准持续收录新的失败案例，并移除模型已经能够解决的问题，使评估始终聚焦于反复出现的推理错误。
+参与者提交日常生活中容易让大语言模型反复出错的问题。随着模型进步，评测集会移除模型已经能稳定答对的题目，再补充新的出错案例，让测试始终聚焦于尚未解决的问题。

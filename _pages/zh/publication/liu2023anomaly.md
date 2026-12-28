@@ -6,4 +6,4 @@ permalink: /zh/publication/liu2023anomaly/
 alternate: /publication/liu2023anomaly
 ---
 
-我们利用 DistilBERT 学习 Unix 命令的结构和语法，从整个会话中识别偏离正常模式的行为。研究比较了无监督和监督两种方法，并在来自企业生产系统的大规模数据集上进行验证，考察了人工标注有限时的异常检测效果。
+一条命令单独看可能很常见，放在整段会话中却可能显得异常。我们让 DistilBERT 学习 Unix 命令序列中的规律，再用企业系统的实际会话数据，比较有标注和无标注两种训练方式的检测效果。

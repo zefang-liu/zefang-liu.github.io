@@ -6,4 +6,4 @@ permalink: /zh/publication/anwar2025agentbnb/
 alternate: /publication/anwar2025agentbnb
 ---
 
-传统桌面推演需要专人组织，往往难以反复开展。AgentBnB 将 Backdoors & Breaches 搬到浏览器中，让大语言模型扮演队友，并由助手按需检索资料、提供提示。随着参与者逐渐熟悉任务，系统会减少提示。初步测试以单人演练为主，样本量较小，仍需在多人场景下验证训练效果。
+AgentBnB 把卡牌游戏 Backdoors & Breaches 改编成可以单人练习的浏览器游戏。大语言模型扮演队友，助手根据需要查找资料并提供提示。4名研究生参加了试用。我们询问了他们是否愿意继续使用，但样本量还不足以判断训练能否提高实际技能。

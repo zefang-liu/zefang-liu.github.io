@@ -6,4 +6,4 @@ permalink: /zh/publication/quan2024econlogicqa/
 alternate: /publication/quan2024econlogicqa
 ---
 
-EconLogicQA 要求模型理解复杂经济事件之间的联系，推断事件的先后顺序。我们介绍了数据集的构建方法，并比较多种大语言模型在这些问题上的表现，分析它们在经济情境中进行时序推理的能力。
+我们根据经济、商业和供应链领域的文章设计问题，要求模型为多个相关事件排序。要排对顺序，模型需要理解事件之间的联系，判断哪些事件必须先发生。

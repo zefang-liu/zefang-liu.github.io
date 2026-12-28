@@ -6,4 +6,4 @@ permalink: /zh/publication/liu2024application2/
 alternate: /publication/liu2024application2
 ---
 
-我们将 NeuralPlasmaODE 用于 ITER 的感应和非感应运行场景，研究燃烧等离子体中的能量传递。模拟结果表明，在所研究的场景下，辐射和输运可以有效移除芯部多余的热量，防止热失控。
+我们利用 DIII-D 实验估算出的参数，模拟 ITER 的感应和非感应两种运行模式。在这两种模拟中，辐射和热输运都能带走芯部多余的热量，避免热失控。

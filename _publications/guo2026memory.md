@@ -4,8 +4,8 @@ authors: "Minghao Guo, Qingyue Jiao, Xiujin Liu, …, <b>Zefang Liu</b>, …, Zi
 collection: publications
 category: preprints
 permalink: /publication/guo2026memory
-excerpt: "This survey examines what multimodal agents remember and how they decide which memories to keep."
-excerpt_zh: "这篇综述探讨多模态智能体会记住哪些信息，以及它们如何决定保留哪些记忆。"
+excerpt: "This survey examines what agents remember from text, images and other inputs, and how they decide what to keep."
+excerpt_zh: "这篇综述探讨智能体如何记住文字、图像等信息，又如何决定保留哪些内容。"
 date: 2026-10-14
 venue: "arXiv:2610.19366"
 paperurl: "https://arxiv.org/abs/2610.19366"
@@ -15,7 +15,7 @@ citation: "Minghao Guo et al. &quot;Seeing, Maintaining, and Learning: The Evolu
 
 **Summary**
 
-This survey examines what multimodal agents remember and how they decide which memories to keep. We compare ways to store information from different media and distinguish systems that reuse fixed memories, update records under fixed rules, or learn how to manage their memories over time.
+We compare how agents store information from different sources and how they update it over time. Some reuse a fixed set of memories. Others follow rules for updating those memories, or learn to change the rules themselves as they gain experience.
 
 The [companion reading list](https://github.com/Seeing-Maintaining-Learning/multimodal-agent-memory-evolution) groups papers and benchmarks by modality and memory design.
 

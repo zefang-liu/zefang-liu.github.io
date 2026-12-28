@@ -6,4 +6,4 @@ permalink: /zh/publication/quan2026automars/
 alternate: /publication/quan2026automars
 ---
 
-AutoMARS 让不同领域的智能体并行分析潜在选址的风险。各智能体分别考察交通、自然灾害、环境状况和当地经济，系统再汇总证据，形成各个候选地点的综合风险评估。
+AutoMARS 把选址评估拆成多项任务，交给不同领域的智能体并行处理。各智能体调用分析工具评估不同风险，系统再汇总结果，方便规划人员比较候选地点并了解判断依据。
