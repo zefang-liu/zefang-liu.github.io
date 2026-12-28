@@ -1,3 +1,14 @@
 {%- assign year = include.paper.date | date: "%Y" -%}
 {%- assign year = include.paper.venue_year | default: year | append: "" -%}
-<i>{{ include.paper.venue }}</i>{% unless include.paper.venue contains year %}, {{ year }}{% endunless -%}
+{%- if include.compact and include.paper.category == 'preprints' and include.paper.venue contains 'arXiv:' -%}
+  {%- if page.lang == 'zh-CN' -%}
+    arXiv 预印本，{{ year }}
+  {%- else -%}
+    <i>arXiv preprint</i>, {{ year }}
+  {%- endif -%}
+{%- elsif page.lang == 'zh-CN' -%}
+  {%- assign venue = include.paper.venue_zh | default: include.paper.venue -%}
+  {{ venue }}{% unless venue contains year %}，{{ year }}{% endunless %}
+{%- else -%}
+  <i>{{ include.paper.venue }}</i>{% unless include.paper.venue contains year %}, {{ year }}{% endunless %}
+{%- endif -%}

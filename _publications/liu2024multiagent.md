@@ -4,10 +4,12 @@ authors: "<b>Zefang Liu</b>"
 collection: publications
 category: conferences
 permalink: /publication/liu2024multiagent
-excerpt: 'This paper explores LLM-based multi-agent collaboration in incident response, analyzing team structures using the Backdoors & Breaches card game.'
+excerpt: "We studied how teams of AI agents share information and make decisions during simulated security incidents."
+excerpt_zh: "我们研究由 AI 智能体组成的团队在模拟网络安全事件中如何共享信息、做出决策。"
 date: 2024-12-01
 venue_year: 2025
 venue: 'AAAI 2025 Workshop on Multi-Agent AI in the Real World (MARW)'
+venue_zh: "AAAI 2025真实场景中的多智能体人工智能研讨会（MARW）"
 paperurl: 'https://openreview.net/pdf?id=X5DOAuQnH2'
 codeurl: 'https://github.com/zefang-liu/AutoBnB'
 posterurl: /files/liu2024multiagent_poster.pdf
@@ -15,6 +17,6 @@ confurl: 'https://sites.google.com/view/marw-ai-agents/accepted-papers'
 citation: 'Liu, Zefang. &quot;Multi-Agent Collaboration in Incident Response with Large Language Models.&quot; <i>AAAI 2025 Workshop on Multi-Agent AI in the Real World (MARW)</i>.'
 ---
 
-**Abstract**
+**Summary**
 
-Incident response (IR) is a critical aspect of cybersecurity, requiring rapid decision-making and coordinated efforts to address cyberattacks effectively. Leveraging large language models (LLMs) as intelligent agents offers a novel approach to enhancing collaboration and efficiency in IR scenarios. This paper explores the application of LLM-based multi-agent collaboration using the Backdoors & Breaches framework, a tabletop game designed for cybersecurity training. We simulate real-world IR dynamics through various team structures, including centralized, decentralized, and hybrid configurations. By analyzing agent interactions and performance across these setups, we provide insights into optimizing multi-agent collaboration for incident response. Our findings highlight the potential of LLMs to enhance decision-making, improve adaptability, and streamline IR processes, paving the way for more effective and coordinated responses to cyber threats.
+In the Backdoors & Breaches tabletop game, we compared teams led by one agent, teams that decided together and teams that combined both approaches. A leader helped coordinate work, but teams sometimes missed clues when members failed to share what they knew.

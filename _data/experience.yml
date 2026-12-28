@@ -1,0 +1,29 @@
+work:
+  - start: 2025-04
+    en: [Applied Researcher, Capital One]
+    zh-CN: [应用研究员, 第一资本]
+  - start: 2022-02
+    end: 2025-04
+    en: [Applied AI/ML Senior Associate, JPMorganChase]
+    zh-CN: [应用人工智能高级专员, 摩根大通]
+  - start: 2021-06
+    end: 2021-08
+    en: [Applied AI/ML Summer Associate, JPMorganChase]
+    zh-CN: [应用人工智能暑期实习生, 摩根大通]
+education:
+  - start: 2018-05
+    end: 2022-08
+    en: [Ph.D. in Nuclear Engineering, Georgia Institute of Technology]
+    zh-CN: [核工程博士, 佐治亚理工学院]
+  - start: 2018-05
+    end: 2021-12
+    en: [M.S. in Computational Science and Engineering, Georgia Institute of Technology]
+    zh-CN: [计算科学与工程硕士, 佐治亚理工学院]
+  - start: 2016-08
+    end: 2018-05
+    en: [M.S. in Aerospace Engineering, Georgia Institute of Technology]
+    zh-CN: [航空航天工程硕士, 佐治亚理工学院]
+  - start: 2012-09
+    end: 2016-06
+    en: [B.E. in Energy and Power Engineering, Shandong University]
+    zh-CN: [能源与动力工程学士, 山东大学]

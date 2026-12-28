@@ -1,0 +1,8 @@
+{% assign month_date = include.value | append: '-01' %}
+<time datetime="{{ include.value }}">
+  {% if page.lang == 'zh-CN' %}
+    {{ month_date | date: '%Y' }}年<span>{{ month_date | date: '%-m' }}</span>月
+  {% else %}
+    <span>{{ month_date | date: '%b' }}</span> {{ month_date | date: '%Y' }}
+  {% endif %}
+</time>

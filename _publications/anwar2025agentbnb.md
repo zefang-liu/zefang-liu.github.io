@@ -4,7 +4,8 @@ authors: "Arman Anwar, <b>Zefang Liu</b>"
 collection: publications
 category: preprints
 permalink: /publication/anwar2025agentbnb
-excerpt: 'AgentBnB uses AI agents and retrieval-based hints to turn cybersecurity tabletop training into a lightweight, scalable browser game.'
+excerpt: "AgentBnB lets people practice responding to a simulated security incident in a browser, with AI teammates and hints on demand."
+excerpt_zh: "AgentBnB 让参与者在浏览器中与 AI 队友一起处理模拟网络安全事件，需要时可以随时获取提示。"
 date: 2025-10-31
 venue: 'arXiv:2511.00265'
 paperurl: 'https://arxiv.org/abs/2511.00265'
@@ -12,6 +13,6 @@ citation: 'Anwar, Arman, and Zefang Liu. &quot;AgentBnB: A Browser-Based Cyberse
 
 ---
 
-**Abstract**
+**Summary**
 
-Traditional cybersecurity tabletop exercises (TTXs) provide valuable training but are often scripted, resource-intensive, and difficult to scale. We introduce AgentBnB, a browser-based re-imagining of the Backdoors & Breaches game that integrates large language model teammates with a Bloom-aligned, retrieval-augmented copilot (C2D2). The system expands a curated corpus into factual, conceptual, procedural, and metacognitive snippets, delivering on-demand, cognitively targeted hints. Prompt-engineered agents employ a scaffolding ladder that gradually fades as learner confidence grows. In a solo-player pilot with four graduate students, participants reported greater intention to use the agent-based version compared to the physical card deck and viewed it as more scalable, though a ceiling effect emerged on a simple knowledge quiz. Despite limitations of small sample size, single-player focus, and narrow corpus, these early findings suggest that large language model augmented TTXs can provide lightweight, repeatable practice without the logistical burden of traditional exercises. Planned extensions include multi-player modes, telemetry-driven coaching, and comparative studies with larger cohorts.
+AgentBnB adapts the Backdoors & Breaches card game for solo practice. Language models play teammates, and an assistant looks up relevant material to offer hints. Four graduate students tried the game. The pilot explored whether they would use it again, but was too small to establish whether it improved their skills.

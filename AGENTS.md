@@ -1,6 +1,6 @@
 # Working on Zefang Liu’s homepage
 
-This is a personal Jekyll site based on [Academic Pages](https://github.com/academicpages/academicpages.github.io). Keep public site copy in English.
+This is a personal Jekyll site based on [Academic Pages](https://github.com/academicpages/academicpages.github.io). English is the default language. Keep the Simplified Chinese homepage and publications archive under `/zh/` in sync with their English counterparts.
 
 ## Scope
 
@@ -13,6 +13,13 @@ This is a personal Jekyll site based on [Academic Pages](https://github.com/acad
 - Compare upstream changes with the local implementation and port relevant fixes. Preserve the site settings, navigation, custom publication layouts, and existing URLs.
 - The December 2026 review compared against upstream `c433dbd`. Only selected fixes were applied. Recheck older changes if needed.
 - Edit JavaScript sources under `assets/js/` and run `npm run build:js` to regenerate the tracked `main.min.js`. Avoid hand-editing generated files.
+
+## Chinese pages
+
+- Use `lang: zh-CN` on Chinese pages and reciprocal `alternate` paths on translated page pairs. Keep English URLs stable.
+- Keep one publication record per paper. Add a short `excerpt_zh` alongside `excerpt` when available. Keep original titles, author names, venues and citations. Use `venue_zh` for Chinese venue names, retaining acronyms and workshop designations. Add a Chinese title and research summary in `_pages/zh/publication/<id>.md` with layout `paper-zh` and `alternate` set to the English permalink. Missing translations fall back to English.
+- Maintain dates and both language versions of work and education labels in `_data/experience.yml`.
+- Check `/zh/`, `/zh/publications/` and switching languages both ways when changing shared templates or translations.
 
 ## Publications
 

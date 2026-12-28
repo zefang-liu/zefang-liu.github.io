@@ -102,6 +102,25 @@ $(document).ready(function () {
   // Enable the theme toggle
   $('#theme-toggle').on('click', toggleTheme);
 
+  const backToTop = document.querySelector('.back-to-top');
+  if (backToTop) {
+    const updateVisibility = () => {
+      backToTop.hidden = window.scrollY < Math.min(400, window.innerHeight / 2);
+    };
+    window.addEventListener('scroll', updateVisibility, { passive: true });
+    window.addEventListener('resize', updateVisibility);
+    updateVisibility();
+    backToTop.addEventListener('click', (event) => {
+      event.preventDefault();
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      // Keep keyboard focus near the top without highlighting the name on pointer clicks.
+      if (event.detail === 0) {
+        document.querySelector('#site-nav a').focus({ preventScroll: true });
+      }
+      window.scrollTo({ top: 0, behavior: reducedMotion ? 'instant' : 'smooth' });
+    });
+  }
+
   // Enable the sticky footer
   var bumpIt = function () {
     $("body").css("margin-bottom", $(".page__footer").outerHeight(true));
@@ -134,7 +153,7 @@ $(document).ready(function () {
   });
 
   // Init smooth scroll, this needs to be slightly more than then fixed masthead height
-  $("a").smoothScroll({
+  $("a").not(".publication-index a, .back-to-top").smoothScroll({
     offset: -scssMastheadHeight,
     preventDefault: false,
   });

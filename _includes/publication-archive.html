@@ -1,0 +1,27 @@
+{% include base_path %}
+
+{% if site.publication_category %}
+  <nav class="publication-index" aria-label="{% if page.lang == 'zh-CN' %}论文分类{% else %}Publication categories{% endif %}">
+    {% for category in site.publication_category %}
+      {% assign key = category[0] %}
+      {% assign papers = site.publications | where: 'category', key %}
+      {% if papers.size > 0 %}
+        <a href="#{{ key }}">{{ site.data[page.lang].categories[key] | default: category[1].title }} <span>({{ papers.size }})</span></a>
+      {% endif %}
+    {% endfor %}
+  </nav>
+  {% for category in site.publication_category  %}
+    {% assign key = category[0] %}
+    {% assign papers = site.publications | where: 'category', key %}
+    {% if papers.size > 0 %}
+      <h2 class="publication-category" id="{{ key }}" tabindex="-1">{{ site.data[page.lang].categories[key] | default: category[1].title }}</h2><hr />
+      {% for post in papers reversed %}
+        {% include archive-single.html %}
+      {% endfor %}
+    {% endif %}
+  {% endfor %}
+{% else %}
+  {% for post in site.publications reversed %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}

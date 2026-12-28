@@ -1,9 +1,8 @@
+{% assign link_lang = page.lang | default: 'en' %}
 <div class="paper-links">
-  {% if include.paper.paperurl %} <a href="{{ include.paper.paperurl }}">Paper</a> {% endif %}
-  {% if include.paper.slidesurl %} <a href="{{ include.paper.slidesurl }}">Slides</a> {% endif %}
-  {% if include.paper.posterurl %} <a href="{{ include.paper.posterurl }}">Poster</a> {% endif %}
-  {% if include.paper.codeurl %} <a href="{{ include.paper.codeurl }}">Code</a> {% endif %}
-  {% if include.paper.dataurl %} <a href="{{ include.paper.dataurl }}">Data</a> {% endif %}
-  {% if include.paper.weburl %} <a href="{{ include.paper.weburl }}">Website</a> {% endif %}
-  {% if include.paper.confurl %} <a href="{{ include.paper.confurl }}">Conference</a> {% endif %}
+  {% for field in site.data.paper_links %}
+    {%- assign key = field[0] -%}
+    {%- assign href = include.paper[key] -%}
+    {% if href %}<a href="{{ href | escape }}">{{ field[1][link_lang] | default: field[1].en }}</a>{% endif %}
+  {% endfor %}
 </div>

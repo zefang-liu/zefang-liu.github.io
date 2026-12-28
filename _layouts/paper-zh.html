@@ -1,0 +1,42 @@
+---
+layout: default
+---
+{% assign paper = site.publications | where: "url", page.alternate | first %}
+<div id="main" role="main">
+  {% include sidebar.html %}
+  <article class="page">
+    <div class="page__inner-wrap">
+      <header>
+        <h1 class="page__title">{{ page.title | escape }}</h1>
+        <p lang="en">{{ paper.title | escape }}</p>
+        <p lang="en">{{ paper.authors }}</p>
+        <p>{% include publication-venue.html paper=paper %}</p>
+      </header>
+      <section class="page__content">
+        {% include publication-links.html paper=paper %}
+        <h2>研究简介</h2>
+        {{ content }}
+        {% if paper.content contains '<summary>All authors</summary>' %}
+          {% assign authors = paper.content | split: '<summary>All authors</summary>' | last | split: '</details>' | first %}
+          <details><summary>全部作者</summary>{{ authors }}</details>
+        {% endif %}
+        {% if paper.citation %}
+          <h2>推荐引用</h2>
+          <p lang="en">{{ paper.citation }}</p>
+        {% endif %}
+        <p><a href="{{ '/zh/publications/' | relative_url }}">返回学术论文列表</a></p>
+      </section>
+      {% include social-share.html %}
+      <nav class="pagination">
+        {% assign directions = "previous,next" | split: "," %}
+        {% for direction in directions %}
+          {% assign neighbor = paper[direction] %}
+          {% if neighbor %}
+            {% assign translation = site.pages | where: 'alternate', neighbor.url | first %}
+            <a class="pagination--pager" href="{{ translation.url | default: neighbor.url | relative_url }}" title="{{ translation.title | default: neighbor.title | escape }}">{% if direction == 'previous' %}上一篇{% else %}下一篇{% endif %}</a>
+          {% endif %}
+        {% endfor %}
+      </nav>
+    </div>
+  </article>
+</div>
