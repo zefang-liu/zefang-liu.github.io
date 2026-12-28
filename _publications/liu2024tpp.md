@@ -2,6 +2,7 @@
 title: "TPP-LLM: Modeling Temporal Point Processes by Efficiently Fine-Tuning Large Language Models"
 authors: "<b>Zefang Liu</b>, Yinzhu Quan"
 collection: publications
+selected: true
 category: conferences
 permalink: /publication/liu2024tpp
 excerpt: "TPP-LLM uses past events and their timing to predict what will happen next and when."

@@ -2,6 +2,7 @@
 title: "AdaMoLE: Fine-Tuning Large Language Models with Adaptive Mixture of Low-Rank Adaptation Experts"
 authors: "<b>Zefang Liu</b>, Jiahua Luo"
 collection: publications
+selected: true
 category: conferences
 permalink: /publication/liu2024adamole
 excerpt: "AdaMoLE lets a language model choose how many specialist modules to use for each input."

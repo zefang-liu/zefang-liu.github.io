@@ -18,6 +18,6 @@ author_profile: true
 
 {% include experience.html entries=site.data.experience.education %}
 
-## 学术论文
+## 代表性论文
 
 {% include paper-list.html %}

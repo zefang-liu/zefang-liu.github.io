@@ -2,6 +2,7 @@
 title: "ReHear: Iterative Pseudo-Label Refinement for Semi-Supervised Speech Recognition via Audio Large Language Models"
 authors: "<b>Zefang Liu</b>, Chenyang Zhu, Sangwoo Cho, Shi-Xiong Zhang"
 collection: publications
+selected: true
 category: conferences
 permalink: /publication/liu2026rehear
 excerpt: "ReHear checks machine-generated transcripts against the recording so a speech recognizer can learn from corrected examples."

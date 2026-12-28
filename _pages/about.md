@@ -20,6 +20,6 @@ Hi! I’m an applied researcher at Capital One, working on large language models
 
 {% include experience.html entries=site.data.experience.education %}
 
-## Publications
+## Selected Publications
 
 {% include paper-list.html %}

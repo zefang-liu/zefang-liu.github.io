@@ -2,6 +2,7 @@
 title: "EconWebArena: Benchmarking Autonomous Agents on Economic Tasks in Realistic Web Environments"
 authors: "<b>Zefang Liu</b>, Yinzhu Quan"
 collection: publications
+selected: true
 category: conferences
 permalink: /publication/liu2025econwebarena
 excerpt: "EconWebArena tests whether agents can find and interpret economic data in 360 tasks drawn from 82 real websites."

@@ -2,6 +2,7 @@
 title: "InvAgent: A Large Language Model based Multi-Agent System for Inventory Management in Supply Chains"
 authors: "Yinzhu Quan, <b>Zefang Liu</b>"
 collection: publications
+selected: true
 category: conferences
 permalink: /publication/quan2024invagent
 excerpt: "InvAgent uses language models to help several parts of a supply chain adjust their orders as demand changes."

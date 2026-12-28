@@ -2,6 +2,7 @@
 title: "CyberBench: A Multi-Task Benchmark for Evaluating Large Language Models in Cybersecurity"
 authors: "<b>Zefang Liu</b>, Jialei Shi, John F. Buford"
 collection: publications
+selected: true
 category: conferences
 permalink: /publication/liu2024cyberbench
 excerpt: "CyberBench tests how well language models handle security tasks such as summarizing news and answering questions."

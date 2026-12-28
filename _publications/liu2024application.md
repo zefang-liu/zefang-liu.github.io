@@ -2,6 +2,7 @@
 title: "Application of Neural Ordinary Differential Equations for Tokamak Plasma Dynamics Analysis"
 authors: "<b>Zefang Liu</b>, Weston M. Stacey"
 collection: publications
+selected: true
 category: conferences
 permalink: /publication/liu2024application
 excerpt: "We used DIII-D measurements to test a model of how energy moves through a plasma under different heating conditions."

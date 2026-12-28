@@ -2,6 +2,7 @@
 title: "SpeechDecisionBench: Evaluating Structured Decisions from Speech"
 authors: "<b>Zefang Liu</b>, Rongqing Huang, Sanjay Raghavendra, Chenyang Zhu, Pengshan Cai, Xujun Peng, Sangwoo Cho, Sambit Sahu, Shi-Xiong Zhang"
 collection: publications
+selected: true
 category: preprints
 permalink: /publication/liu2026speechdecisionbench
 excerpt: "SpeechDecisionBench tests whether models can use a recording to make a choice, answer yes or no, or assign a rating."

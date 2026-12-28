@@ -1,5 +1,13 @@
+{% assign selected_papers = site.publications | where: "selected", true %}
 <ul class="paper-list">
-    {% for post in site.publications reversed %}
+  {% for post in selected_papers reversed %}
     {% include archive-single-cv.html %}
-    {% endfor %}
+  {% endfor %}
 </ul>
+<p>
+  {% if page.lang == 'zh-CN' %}
+    <a href="{{ '/zh/publications/' | relative_url }}">查看全部论文 →</a>
+  {% else %}
+    <a href="{{ '/publications/' | relative_url }}">View all publications →</a>
+  {% endif %}
+</p>
