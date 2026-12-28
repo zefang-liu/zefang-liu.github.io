@@ -7,6 +7,7 @@ permalink: /publication/liu2020one
 excerpt: 'This paper develops a multi-region, multi-timescale transport model to simulate burning plasma dynamics in tokamaks, addressing energy transport and radiation effects to prevent thermal runaway instability in ITER scenarios.'
 date: 2020-11-11
 venue: '62nd Annual Meeting of the APS Division of Plasma Physics'
+slidesurl: /files/liu2020one_slides.pdf
 confurl: 'https://meetings.aps.org/Meeting/DPP20/Session/PP12.14'
 codeurl: 'https://github.com/zefang-liu/NeuralPlasmaODE'
 citation: 'Liu, Zefang, and Weston Stacey. &quot;A One-Dimensional Multi-Region Multi-Timescale Burning Plasma Dynamics Model for Tokamaks.&quot; <i>APS Division of Plasma Physics Meeting Abstracts</i>. Vol. 2020. 2020.'

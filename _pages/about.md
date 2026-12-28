@@ -9,13 +9,13 @@ redirect_from:
 
 {% include base_path %}
 
-Hello! I’m an applied researcher at Capital One, specializing in foundation models and multi-agent systems. Previously, I was a machine learning scientist at JPMorganChase, where I applied natural language processing to challenges in cybersecurity and technology infrastructure. I hold a PhD in Nuclear Engineering and an MS in Computational Science and Engineering from Georgia Tech. My research focuses on developing and applying machine learning models in cybersecurity, economics, and plasma physics.
+Hi! I’m an applied researcher at Capital One, working on large language models, speech recognition, and multi-agent systems. Previously, I was a machine learning scientist at JPMorganChase, where I applied natural language processing to cybersecurity. I received my PhD in Nuclear Engineering from Georgia Tech, specializing in computational plasma physics.
 
 ## Work Experience
 
 * Applied Researcher, Capital One, Apr 2025 – Present
-* Applied AI ML Associate Sr, JPMorganChase, Feb 2022 – Apr 2025
-* Applied AI & Machine Learning Summer Associate, JPMorganChase, Jun 2021 – Aug 2021
+* Applied AI/ML Senior Associate, JPMorganChase, Feb 2022 – Apr 2025
+* Applied AI/ML Summer Associate, JPMorganChase, Jun 2021 – Aug 2021
 
 ## Education
 
@@ -31,7 +31,3 @@ Hello! I’m an applied researcher at Capital One, specializing in foundation mo
     {% include archive-single-cv.html %}
     {% endfor %}
 </ul>
-
-## Academic Service
-
-* Reviewer: NeurIPS'24 Workshop, AAAI'25 Workshop, ICLR'25, IJCNN'25, NAACL'25 Workshop, COLM'25, ACL'25 Workshop, NeurIPS'25.
