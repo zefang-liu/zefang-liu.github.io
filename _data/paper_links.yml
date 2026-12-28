@@ -1,0 +1,7 @@
+paperurl:  { en: Paper,      zh-CN: 论文 }
+slidesurl: { en: Slides,     zh-CN: 演示 }
+posterurl: { en: Poster,     zh-CN: 海报 }
+codeurl:   { en: Code,       zh-CN: 代码 }
+dataurl:   { en: Data,       zh-CN: 数据 }
+weburl:    { en: Website,    zh-CN: 主页 }
+confurl:   { en: Conference, zh-CN: 会议 }

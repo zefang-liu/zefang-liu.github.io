@@ -5,6 +5,7 @@ collection: publications
 category: preprints
 permalink: /publication/anwar2025agentbnb
 excerpt: 'AgentBnB uses AI agents and retrieval-based hints to turn cybersecurity tabletop training into a lightweight, scalable browser game.'
+excerpt_zh: "AgentBnB 将网络安全桌面推演做成浏览器游戏，由智能体参与演练，并根据检索结果提供提示，方便更多团队开展培训。"
 date: 2025-10-31
 venue: 'arXiv:2511.00265'
 paperurl: 'https://arxiv.org/abs/2511.00265'

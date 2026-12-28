@@ -5,9 +5,11 @@ collection: publications
 category: conferences
 permalink: /publication/liu2024multiagent
 excerpt: 'This paper explores LLM-based multi-agent collaboration in incident response, analyzing team structures using the Backdoors & Breaches card game.'
+excerpt_zh: "我们借助卡牌游戏 Backdoors & Breaches，研究不同团队结构如何影响大语言模型智能体在网络安全事件响应中的协作。"
 date: 2024-12-01
 venue_year: 2025
 venue: 'AAAI 2025 Workshop on Multi-Agent AI in the Real World (MARW)'
+venue_zh: "AAAI 2025真实场景中的多智能体人工智能研讨会（MARW）"
 paperurl: 'https://openreview.net/pdf?id=X5DOAuQnH2'
 codeurl: 'https://github.com/zefang-liu/AutoBnB'
 posterurl: /files/liu2024multiagent_poster.pdf

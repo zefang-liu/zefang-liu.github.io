@@ -5,8 +5,10 @@ collection: publications
 category: conferences
 permalink: /publication/liu2023anomaly
 excerpt: 'This paper leverages DistilBERT for anomaly detection in Unix shell sessions using both unsupervised and supervised methods, demonstrating effective detection of anomalous behavior with minimal data labeling.'
+excerpt_zh: "我们采用监督和无监督两种方法，用 DistilBERT 识别 Unix 命令行会话中的异常行为，减少对人工标注的依赖。"
 date: 2023-10-01
 venue: '2023 Conference on Applied Machine Learning in Information Security (CAMLIS)'
+venue_zh: "2023年信息安全中的机器学习应用会议（CAMLIS）"
 paperurl: 'https://arxiv.org/abs/2310.13247'
 slidesurl: /files/liu2023anomaly_slides.pdf
 confurl: 'https://www.camlis.org/camlis-2023'

@@ -5,9 +5,11 @@ collection: publications
 category: conferences
 permalink: /publication/liu2024tpp
 excerpt: 'This paper introduces TPP-LLM, a framework that integrates large language models with temporal embeddings to improve event sequence modeling and prediction, demonstrating strong performance across multiple real-world datasets.'
+excerpt_zh: "TPP-LLM 将时间嵌入引入大语言模型，在多个真实数据集上提升了事件序列建模与预测的效果。"
 date: 2024-10-01
 venue_year: 2025
 venue: 'ICLR 2025 Workshop on Foundation Models in the Wild (FM-Wild)'
+venue_zh: "ICLR 2025真实场景中的基础模型研讨会（FM-Wild）"
 paperurl: 'https://openreview.net/pdf?id=gNrXxnfHXI'
 codeurl: 'https://github.com/zefang-liu/TPP-LLM'
 dataurl: 'https://huggingface.co/tppllm'

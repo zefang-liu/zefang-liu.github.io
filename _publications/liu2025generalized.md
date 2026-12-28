@@ -5,6 +5,7 @@ collection: publications
 category: preprints
 permalink: /publication/liu2025generalized
 excerpt: 'A generalized multinodal model is introduced for toroidal plasma, enabling flexible simulation of particle and energy transport and efficient integration with reactor-scale and data-driven plasma studies.'
+excerpt_zh: "我们提出了适用于环形等离子体的广义多节点模型，模拟粒子和能量输运，并支持反应堆尺度模拟与数据驱动的等离子体研究。"
 date: 2025-07-18
 venue: 'arXiv:2507.13627'
 paperurl: 'https://arxiv.org/abs/2507.13627'

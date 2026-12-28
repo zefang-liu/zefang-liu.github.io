@@ -5,6 +5,7 @@ collection: publications
 category: preprints
 permalink: /publication/liu2026rolehear
 excerpt: "RoleHear transcribes conversations as they happen and labels each turn with the speaker’s role."
+excerpt_zh: "RoleHear 实时转写对话，并为每一轮发言标注说话人的角色。"
 date: 2026-10-24
 venue: "arXiv:2610.33765"
 paperurl: "https://arxiv.org/abs/2610.33765"

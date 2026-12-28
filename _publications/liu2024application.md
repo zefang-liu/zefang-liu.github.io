@@ -5,8 +5,10 @@ collection: publications
 category: conferences
 permalink: /publication/liu2024application
 excerpt: 'A novel Neural ODE-based model is introduced for simulating tokamak plasma dynamics, offering precise energy transfer analysis crucial for advancing controlled thermonuclear fusion.'
+excerpt_zh: "我们用神经常微分方程模拟托卡马克等离子体的动态变化，分析受控热核聚变过程中的能量传递。"
 date: 2024-03-01
 venue: 'ICLR 2024 Workshop on AI4DifferentialEquations in Science (AI4DiffEqtnsInSci)'
+venue_zh: "ICLR 2024面向科学研究的人工智能微分方程求解研讨会（AI4DiffEqtnsInSci）"
 paperurl: 'https://openreview.net/pdf?id=xxVd8WBzNi'
 posterurl: /files/liu2024application_poster.pdf
 codeurl: 'https://github.com/zefang-liu/NeuralPlasmaODE'

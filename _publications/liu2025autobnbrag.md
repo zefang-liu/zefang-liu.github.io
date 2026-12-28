@@ -5,8 +5,10 @@ collection: publications
 category: conferences
 permalink: /publication/liu2025autobnbrag
 excerpt: 'AutoBnB-RAG adds retrieval-augmented generation to multi-agent incident response, improving coordination and decision-making in cyber incident simulations.'
+excerpt_zh: "AutoBnB-RAG 将检索增强生成引入多智能体协作，帮助智能体在模拟网络安全事件中协调行动、制定应对方案。"
 date: 2025-08-18
 venue: 'ICDM 2025 Workshop on the Use of Large Language Models for Cybersecurity (LLM4Sec)'
+venue_zh: "ICDM 2025大语言模型在网络安全中的应用研讨会（LLM4Sec）"
 paperurl: 'https://doi.org/10.1109/ICDMW69685.2025.00141'
 codeurl: 'https://github.com/zefang-liu/AutoBnB'
 posterurl: /files/liu2025autobnbrag_poster.pdf

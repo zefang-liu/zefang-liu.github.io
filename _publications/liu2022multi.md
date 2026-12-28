@@ -5,8 +5,10 @@ collection: publications
 category: conferences
 permalink: /publication/liu2022multi
 excerpt: 'This paper develops a multi-region, multi-timescale transport model to simulate burning plasma dynamics in tokamaks, addressing energy transport and radiation effects to prevent thermal runaway instability in ITER scenarios.'
+excerpt_zh: "我们用多区域、多时间尺度输运模型模拟托卡马克中的燃烧等离子体，研究能量输运和辐射如何影响 ITER 的热稳定性。"
 date: 2022-10-18
 venue: '64th Annual Meeting of the APS Division of Plasma Physics'
+venue_zh: "美国物理学会（APS）等离子体物理分会第64届年会"
 confurl: 'https://meetings.aps.org/Meeting/DPP22/Session/GO05.6'
 slidesurl: /files/liu2022multi_slides.pdf
 codeurl: 'https://github.com/zefang-liu/NeuralPlasmaODE'

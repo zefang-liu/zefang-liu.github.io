@@ -5,6 +5,7 @@ collection: publications
 category: preprints
 permalink: /publication/liu2023secqa
 excerpt: 'SecQA introduces a specialized dataset for evaluating the performance of large language models in computer security through multiple-choice questions.'
+excerpt_zh: "SecQA 通过计算机安全领域的选择题，评估大语言模型对安全知识的掌握程度。"
 date: 2023-12-01
 venue: 'arXiv:2312.15838'
 paperurl: 'https://arxiv.org/abs/2312.15838'

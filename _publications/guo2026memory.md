@@ -5,6 +5,7 @@ collection: publications
 category: preprints
 permalink: /publication/guo2026memory
 excerpt: "This survey examines what multimodal agents remember and how they decide which memories to keep."
+excerpt_zh: "这篇综述探讨多模态智能体会记住哪些信息，以及它们如何决定保留哪些记忆。"
 date: 2026-10-14
 venue: "arXiv:2610.19366"
 paperurl: "https://arxiv.org/abs/2610.19366"

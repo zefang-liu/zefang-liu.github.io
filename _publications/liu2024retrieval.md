@@ -5,9 +5,11 @@ collection: publications
 category: conferences
 permalink: /publication/liu2024retrieval
 excerpt: 'We present TESRBench, a benchmark for retrieving temporal event sequences from descriptions, and TPP-Embedding, a model aligning sequences and descriptions in a shared embedding space, achieving state-of-the-art performance on TESRBench.'
+excerpt_zh: "给定一段文字，如何找出对应的事件序列？我们提出评测基准 TESRBench，并设计了将事件序列和文本映射到同一向量空间的 TPP-Embedding 模型。"
 date: 2024-10-15
 venue_year: 2025
 venue: 'NAACL 2025 Workshop on Knowledge-Augmented Methods for NLP (KnowledgeNLP)'
+venue_zh: "NAACL 2025自然语言处理中的知识增强方法研讨会（KnowledgeNLP）"
 paperurl: 'https://aclanthology.org/2025.knowledgenlp-1.3/'
 codeurl: 'https://github.com/zefang-liu/TPP-Embedding'
 dataurl: 'https://huggingface.co/tppllm'

@@ -4,8 +4,14 @@ layout: compress
 
 {% include base_path %}
 
+{% assign alternate_url = page.alternate %}
+{% if page.collection == 'publications' %}
+  {% assign translation = site.pages | where: 'alternate', page.url | first %}
+  {% assign alternate_url = translation.url %}
+{% endif %}
+
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
+<html lang="{{ page.lang | default: "en" }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
   <head>
     {% include head.html %}
     {% include head/custom.html %}

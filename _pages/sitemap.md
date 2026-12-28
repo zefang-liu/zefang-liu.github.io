@@ -12,7 +12,8 @@ author_profile: true
 ## Pages
 
 <ul>
-  {% for link in site.data.navigation.main %}
+  {% assign pages = site.data.navigation.main | concat: site.data.navigation.zh %}
+  {% for link in pages %}
     <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
   {% endfor %}
 </ul>

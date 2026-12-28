@@ -1,0 +1,18 @@
+{% assign language = page.lang | default: 'en' %}
+<ul class="experience">
+  {% for entry in include.entries %}
+    {% assign label = entry[language] %}
+    <li>
+      <span>{{ label[0] }} <span class="organization">{{ label[1] }}</span></span>
+      <span class="dates">
+        {% include month.html value=entry.start %}
+        <span>{% if language == 'zh-CN' %}至{% else %}–{% endif %}</span>
+        {% if entry.end %}
+          {% include month.html value=entry.end %}
+        {% else %}
+          <span>{% if language == 'zh-CN' %}今{% else %}Present{% endif %}</span>
+        {% endif %}
+      </span>
+    </li>
+  {% endfor %}
+</ul>

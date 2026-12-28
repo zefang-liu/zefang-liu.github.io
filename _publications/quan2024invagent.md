@@ -5,9 +5,11 @@ collection: publications
 category: conferences
 permalink: /publication/quan2024invagent
 excerpt: "InvAgent leverages large language models for adaptive and explainable multi-agent inventory management in supply chains, significantly improving efficiency and resilience."
+excerpt_zh: "InvAgent 利用大语言模型协调多个智能体管理供应链库存，使它们能够根据需求变化调整决策，并解释决策依据。"
 date: 2024-07-01
 venue_year: 2025
 venue: 'AAAI 2025 Workshop on Advancing LLM-Based Multi-Agent Collaboration (WMAC)'
+venue_zh: "AAAI 2025基于大语言模型的多智能体协作研讨会（WMAC）"
 paperurl: 'https://arxiv.org/abs/2407.11384'
 codeurl: 'https://github.com/zefang-liu/InvAgent'
 posterurl: /files/quan2024invagent_poster.pdf

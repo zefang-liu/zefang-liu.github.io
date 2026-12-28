@@ -5,6 +5,7 @@ collection: publications
 category: preprints
 permalink: /publication/quan2026automars
 excerpt: "AutoMARS coordinates specialized agents to compare supply chain risks across potential sites."
+excerpt_zh: "AutoMARS 协调各有所长的智能体，比较不同候选地点的供应链风险。"
 date: 2026-10-12
 venue: "arXiv:2610.17206"
 paperurl: "https://arxiv.org/abs/2610.17206"

@@ -5,8 +5,10 @@ collection: publications
 category: conferences
 permalink: /publication/quan2026econskills
 excerpt: "EconSkills turns successful visits to economic data portals into instructions that web agents can reuse."
+excerpt_zh: "EconSkills 将智能体在经济数据网站上成功完成任务的操作过程整理成可复用的指令，帮助网页智能体完成后续任务。"
 date: 2026-10-01
 venue: "NeurIPS 2026 Workshop on Evaluation of Interactive Agents (IAEval)"
+venue_zh: "NeurIPS 2026交互式智能体评估研讨会（IAEval）"
 paperurl: "https://arxiv.org/abs/2609.19523"
 posterurl: /files/quan2026econskills_poster.pdf
 confurl: "https://eval-interactive-agents-workshop.github.io/"

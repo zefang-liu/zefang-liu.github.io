@@ -5,6 +5,7 @@ collection: publications
 category: preprints
 permalink: /publication/liu2021deep
 excerpt: 'This paper introduces a Deep Reinforcement learning-based Group Recommender System (DRGR) using actor-critic networks and the deep deterministic policy gradient algorithm.'
+excerpt_zh: "DRGR 将深度强化学习用于群体推荐，结合 Actor-Critic 网络和深度确定性策略梯度算法，为一组用户共同挑选推荐内容。"
 date: 2021-06-01
 venue: 'arXiv:2106.06900'
 paperurl: 'https://arxiv.org/abs/2106.06900'

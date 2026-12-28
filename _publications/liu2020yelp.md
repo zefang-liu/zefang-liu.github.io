@@ -5,6 +5,7 @@ collection: publications
 category: preprints
 permalink: /publication/liu2020yelp
 excerpt: 'This paper predicts Yelp restaurant ratings using both traditional machine learning models and transformer-based models.'
+excerpt_zh: "我们比较了传统机器学习模型和基于 Transformer 的模型在预测 Yelp 餐厅评分时的表现。"
 date: 2020-12-01
 venue: 'arXiv:2012.06690'
 paperurl: 'https://arxiv.org/abs/2012.06690'

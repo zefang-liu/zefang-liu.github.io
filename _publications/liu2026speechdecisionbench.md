@@ -5,6 +5,7 @@ collection: publications
 category: preprints
 permalink: /publication/liu2026speechdecisionbench
 excerpt: "SpeechDecisionBench tests whether a model can make the right decision from a spoken recording."
+excerpt_zh: "SpeechDecisionBench 评估模型能否根据一段录音中的信息做出正确的结构化决策。"
 date: 2026-12-22
 venue: "arXiv:2612.36113"
 paperurl: "https://arxiv.org/abs/2612.36113"

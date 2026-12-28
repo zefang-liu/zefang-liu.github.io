@@ -5,8 +5,10 @@ collection: publications
 category: conferences
 permalink: /publication/liu2024adamole
 excerpt: 'AdaMoLE introduces a dynamic approach to fine-tuning LLMs by using an adaptive mixture of LoRA experts, outperforming traditional top-k routing methods in various tasks.'
+excerpt_zh: "AdaMoLE 在微调大语言模型时动态选择参与计算的 LoRA 专家，在多项任务中优于固定选择前 k 个专家的路由方法。"
 date: 2024-05-01
 venue: '2024 Conference on Language Modeling (COLM)'
+venue_zh: "2024年语言建模会议（COLM）"
 paperurl: 'https://openreview.net/pdf?id=ndY9qFf9Sa'
 codeurl: 'https://github.com/zefang-liu/AdaMoLE'
 posterurl: 'https://github.com/zefang-liu/AdaMoLE/blob/main/poster.pdf'

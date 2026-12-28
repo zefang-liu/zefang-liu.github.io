@@ -5,6 +5,7 @@ collection: publications
 category: preprints
 permalink: /publication/liu2025optimizing
 excerpt: 'NeuralPlasmaODE is used to optimize external particle and energy sources in tokamaks by solving inverse problems that guide plasma toward desired core conditions through differentiable control.'
+excerpt_zh: "我们利用 NeuralPlasmaODE 求解反问题，优化托卡马克的外部粒子源和能量源，使等离子体芯部达到目标状态。"
 date: 2025-07-13
 venue: 'arXiv:2507.09431'
 paperurl: 'https://arxiv.org/abs/2507.09431'

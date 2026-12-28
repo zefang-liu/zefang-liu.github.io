@@ -5,8 +5,10 @@ collection: publications
 category: conferences
 permalink: /publication/liu2024review
 excerpt: 'This paper examines how pre-trained language models enhance cybersecurity across various tasks and calls for continued innovation in this field.'
+excerpt_zh: "这篇综述梳理了预训练语言模型在多种网络安全任务中的应用，并讨论了未来的研究方向。"
 date: 2024-02-01
 venue: '2024 12th International Symposium on Digital Forensics and Security (ISDFS)'
+venue_zh: "第12届数字取证与安全国际研讨会（ISDFS 2024）"
 paperurl: 'https://ieeexplore.ieee.org/abstract/document/10527236'
 slidesurl: /files/liu2024review_slides.pdf
 confurl: 'https://ieeexplore.ieee.org/xpl/conhome/10526462/proceeding'

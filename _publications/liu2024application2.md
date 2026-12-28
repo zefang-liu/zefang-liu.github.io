@@ -5,9 +5,11 @@ collection: publications
 category: conferences
 permalink: /publication/liu2024application2
 excerpt: 'A neural ODE-based burning plasma dynamics model, NeuralPlasmaODE, simulates energy transfer in ITER plasmas for both inductive and non-inductive scenarios.'
+excerpt_zh: "NeuralPlasmaODE 用神经常微分方程模拟 ITER 在感应和非感应运行模式下燃烧等离子体中的能量传递。"
 date: 2024-08-01
 venue_year: 2025
 venue: 'AAAI 2025 Workshop on AI to Accelerate Science and Engineering (AI2ASE)'
+venue_zh: "AAAI 2025人工智能加速科学与工程研究研讨会（AI2ASE）"
 paperurl: 'https://arxiv.org/abs/2408.14404'
 codeurl: 'https://github.com/zefang-liu/NeuralPlasmaODE'
 posterurl: /files/liu2024application2_poster.pdf

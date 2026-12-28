@@ -10,3 +10,9 @@ main:
 
   - title: "Publications"
     url: /publications/
+
+zh:
+  - title: "关于我"
+    url: /zh/
+  - title: "学术论文"
+    url: /zh/publications/

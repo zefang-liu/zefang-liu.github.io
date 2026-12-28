@@ -5,8 +5,10 @@ collection: publications
 category: conferences
 permalink: /publication/liu2024cyberbench
 excerpt: 'CyberBench introduces a benchmark for evaluating large language models in cybersecurity, alongside CyberInstruct, a fine-tuned LLM that performs competitively in this domain.'
+excerpt_zh: "我们提出了网络安全多任务评测基准 CyberBench，并用它评估经过领域微调的大语言模型 CyberInstruct。"
 date: 2024-02-01
 venue: 'AAAI 2024 Workshop on Artificial Intelligence for Cyber Security (AICS)'
+venue_zh: "AAAI 2024网络安全中的人工智能研讨会（AICS）"
 paperurl: /files/liu2024cyberbench_paper.pdf
 slidesurl: /files/liu2024cyberbench_slides.pdf
 codeurl: 'https://github.com/jpmorganchase/CyberBench'
