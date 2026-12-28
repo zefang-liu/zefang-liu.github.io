@@ -8,8 +8,8 @@ permalink: /publication/liu2025econwebarena
 excerpt: "EconWebArena tests whether agents can find and interpret economic data in 360 tasks drawn from 82 real websites."
 excerpt_zh: "EconWebArena 用来自82个真实网站的360项任务，测试智能体查找和解读经济数据的能力。"
 date: 2026-07-04
-venue: 'ACL 2026 Workshop on Generation, Evaluation and Metrics (GEM) <strong>(Oral)</strong>'
-venue_zh: "ACL 2026生成、评估与度量研讨会（GEM）<strong>（口头报告）</strong>"
+venue: 'ACL 2026 Workshop on Generation, Evaluation and Metrics (GEM)'
+venue_zh: "ACL 2026生成、评估与度量研讨会（GEM）"
 confurl: "https://aclanthology.org/volumes/2026.gem-main/"
 weburl: 'https://econwebarena.github.io'
 paperurl: 'https://aclanthology.org/2026.gem-main.67/'

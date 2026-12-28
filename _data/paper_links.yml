@@ -1,4 +1,5 @@
 paperurl:  { en: Paper,      zh-CN: 论文 }
+patenturl: { en: Patent,     zh-CN: 专利 }
 slidesurl: { en: Slides,     zh-CN: 演示 }
 posterurl: { en: Poster,     zh-CN: 海报 }
 codeurl:   { en: Code,       zh-CN: 代码 }
