@@ -13,20 +13,24 @@ Hi! I’m an applied researcher at Capital One, working on large language models
 
 ## Work Experience
 
-* Applied Researcher, Capital One, Apr 2025 – Present
-* Applied AI/ML Senior Associate, JPMorganChase, Feb 2022 – Apr 2025
-* Applied AI/ML Summer Associate, JPMorganChase, Jun 2021 – Aug 2021
+<ul class="experience">
+  <li><span>Applied Researcher <span class="organization">Capital One</span></span> <span class="dates">Apr 2025 – Present</span></li>
+  <li><span>Applied AI/ML Senior Associate <span class="organization">JPMorganChase</span></span> <span class="dates">Feb 2022 – Apr 2025</span></li>
+  <li><span>Applied AI/ML Summer Associate <span class="organization">JPMorganChase</span></span> <span class="dates">Jun 2021 – Aug 2021</span></li>
+</ul>
 
 ## Education
 
-* Ph.D. in Nuclear Engineering, Georgia Institute of Technology, May 2018 – Aug 2022
-* M.S. in Computational Science and Engineering, Georgia Institute of Technology, May 2018 – Dec 2021
-* M.S. in Aerospace Engineering, Georgia Institute of Technology, Aug 2016 – May 2018
-* B.E. in Energy and Power Engineering, Shandong University, Sep 2012 – Jun 2016
+<ul class="experience">
+  <li><span>Ph.D. in Nuclear Engineering <span class="organization">Georgia Institute of Technology</span></span> <span class="dates">May 2018 – Aug 2022</span></li>
+  <li><span>M.S. in Computational Science and Engineering <span class="organization">Georgia Institute of Technology</span></span> <span class="dates">May 2018 – Dec 2021</span></li>
+  <li><span>M.S. in Aerospace Engineering <span class="organization">Georgia Institute of Technology</span></span> <span class="dates">Aug 2016 – May 2018</span></li>
+  <li><span>B.E. in Energy and Power Engineering <span class="organization">Shandong University</span></span> <span class="dates">Sep 2012 – Jun 2016</span></li>
+</ul>
 
 ## Publications
 
-<ul>
+<ul class="paper-list">
     {% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
     {% endfor %}
