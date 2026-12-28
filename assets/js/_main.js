@@ -113,7 +113,10 @@ $(document).ready(function () {
     backToTop.addEventListener('click', (event) => {
       event.preventDefault();
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      document.querySelector('#site-nav a').focus({ preventScroll: true });
+      // Keep keyboard focus near the top without highlighting the name on pointer clicks.
+      if (event.detail === 0) {
+        document.querySelector('#site-nav a').focus({ preventScroll: true });
+      }
       window.scrollTo({ top: 0, behavior: reducedMotion ? 'instant' : 'smooth' });
     });
   }
