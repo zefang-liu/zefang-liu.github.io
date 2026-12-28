@@ -17,7 +17,7 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body id="top">
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
@@ -30,6 +30,10 @@ layout: compress
         {% include footer.html %}
       </footer>
     </div>
+
+    <a href="#top" class="back-to-top" aria-label="{% if page.lang == 'zh-CN' %}返回顶部{% else %}Back to top{% endif %}">
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </a>
 
     {% include scripts.html %}
 
