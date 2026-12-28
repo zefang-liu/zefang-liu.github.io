@@ -27,7 +27,7 @@ author:
   name             : "Zefang Liu"
   pronouns         : # Example: "he/him/his"
   bio              : "Applied Researcher"
-  location         : "San Francisco Bay Area"
+  location         : "San Jose, CA"
   employer         : "Capital One"
   uri              : # URL
   email            : "zefang.liu@outlook.com"
@@ -37,6 +37,7 @@ author:
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=1h0gUKkAAAAJ&hl=en"
   impactstory      : # URL
+  openreview       : "https://openreview.net/profile?id=%7EZefang_Liu1"
   orcid            : "https://orcid.org/0000-0003-1947-3249"
   semantic         : # URL
   pubmed           : # URL
@@ -48,6 +49,7 @@ author:
   codepen          : # Username
   dribbble         : # Username
   github           : "zefang-liu"
+  huggingface      : "https://huggingface.co/zefang-liu"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
